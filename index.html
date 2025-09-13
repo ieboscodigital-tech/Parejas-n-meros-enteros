@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Apareamiento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Apareamiento de Conceptos</h1>
+    </header>
+    <main>
+        <div class="game-container">
+            <div class="columna">
+                <h2>Términos</h2>
+                <div id="terminos" class="drag-container">
+                    <div class="draggable" data-match="opuesto" draggable="true">Opuesto de un número</div>
+                    <div class="draggable" data-match="valor-absoluto" draggable="true">Valor absoluto</div>
+                    <div class="draggable" data-match="relativos" draggable="true">Números relativos</div>
+                    <div class="draggable" data-match="enteros" draggable="true">Números enteros</div>
+                    <div class="draggable" data-match="referencia" draggable="true">Punto de referencia</div>
+                </div>
+            </div>
+            <div class="columna">
+                <h2>Definiciones</h2>
+                <div id="definiciones" class="drop-container">
+                    <div class="droppable" data-match="enteros">
+                        <p>A. Un conjunto que incluye los números positivos, los negativos y el cero.</p>
+                    </div>
+                    <div class="droppable" data-match="valor-absoluto">
+                        <p>B. La distancia de un número al cero, ignorando la dirección. Se representa con | |.</p>
+                    </div>
+                    <div class="droppable" data-match="opuesto">
+                        <p>C. Un número que está a la misma distancia del cero que otro, pero en el lado contrario de la recta numérica.</p>
+                    </div>
+                    <div class="droppable" data-match="relativos">
+                        <p>D. Cantidades que tienen una dirección o sentido, como la altura o la temperatura.</p>
+                    </div>
+                    <div class="droppable" data-match="referencia">
+                        <p>E. El valor 0 en la recta numérica, usado como punto de partida para la comparación.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="controles-juego">
+            <button onclick="verificarRespuestas()">Verificar</button>
+            <button onclick="reiniciarJuego()">Reiniciar</button>
+        </div>
+        <div id="mensaje" class="mensaje"></div>
+        <div id="puntuacion" class="puntuacion">Puntuación: 0 / 5</div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
